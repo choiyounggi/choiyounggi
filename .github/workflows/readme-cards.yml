@@ -34,7 +34,7 @@ jobs:
           path: profile/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
-          options: username=choiyounggi&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=github_dark
+          options: username=choiyounggi&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=github_dark&bg_color=1a2240&text_color=f6eedc&icon_color=ff8a4c
 
       - name: stats (light)
         uses: stats-organization/github-readme-stats-action@v2
@@ -43,7 +43,7 @@ jobs:
           path: profile/stats-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
-          options: username=choiyounggi&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=default
+          options: username=choiyounggi&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=default&bg_color=fff8ea&text_color=26231f&icon_color=e4502a
 
       # README.md(한국어)용. README.en.md 는 위의 영어 카드를 쓴다.
       - name: stats 한국어 (dark)
@@ -53,7 +53,7 @@ jobs:
           path: profile/stats-ko-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
-          options: username=choiyounggi&locale=kr&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=github_dark
+          options: username=choiyounggi&locale=kr&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=github_dark&bg_color=1a2240&text_color=f6eedc&icon_color=ff8a4c
 
       - name: stats 한국어 (light)
         uses: stats-organization/github-readme-stats-action@v2
@@ -62,7 +62,7 @@ jobs:
           path: profile/stats-ko-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
-          options: username=choiyounggi&locale=kr&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=default
+          options: username=choiyounggi&locale=kr&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=default&bg_color=fff8ea&text_color=26231f&icon_color=e4502a
 
       - name: top-langs (dark)
         uses: stats-organization/github-readme-stats-action@v2
@@ -71,7 +71,7 @@ jobs:
           path: profile/langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
-          options: username=choiyounggi&layout=compact&langs_count=6&hide_border=true&hide_title=true&theme=github_dark
+          options: username=choiyounggi&layout=compact&langs_count=6&hide_border=true&hide_title=true&theme=github_dark&bg_color=1a2240&text_color=f6eedc&icon_color=ff8a4c
 
       - name: top-langs (light)
         uses: stats-organization/github-readme-stats-action@v2
@@ -80,7 +80,17 @@ jobs:
           path: profile/langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
-          options: username=choiyounggi&layout=compact&langs_count=6&hide_border=true&hide_title=true&theme=default
+          options: username=choiyounggi&layout=compact&langs_count=6&hide_border=true&hide_title=true&theme=default&bg_color=fff8ea&text_color=26231f&icon_color=e4502a
+
+      # 잔디를 먹는 뱀. v3 태그의 커밋 SHA 로 핀했다.
+      - name: snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: choiyounggi
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            profile/snake-light.svg?color_snake=#e4502a&color_dots=#f3ead6,#bfe0c4,#8cc79a,#5aa56f,#2f8052
+            profile/snake-dark.svg?color_snake=#ff8a4c&color_dots=#1a2240,#1f5644,#2f7d5e,#4fae80,#8fe3b0
 
       # trophy 는 별개 프로젝트(ryo-ma/github-profile-trophy)의 공식 액션이다.
       # 유일한 태그 v1.0(2026-01-27)에는 theme 입력이 없어(2026-03-03 추가) 커밋 SHA 로 핀했다.
@@ -112,6 +122,7 @@ jobs:
           for f in profile/stats-dark.svg profile/stats-light.svg \
                    profile/stats-ko-dark.svg profile/stats-ko-light.svg \
                    profile/langs-dark.svg profile/langs-light.svg \
+                   profile/snake-dark.svg profile/snake-light.svg \
                    profile/trophy-dark.svg profile/trophy-light.svg; do
             if [ ! -s "$f" ]; then
               echo "::error::$f 가 없거나 비어 있다"; fail=1; continue
