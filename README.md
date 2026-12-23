@@ -1,8 +1,9 @@
 <p align="right">한국어 | <a href="./README.en.md">English</a></p>
 
-## 최영기
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/art-header-dark.svg"><img alt="반복되는 일은 못 참는 개발자, 최영기. 두 번까지는 직접, 세 번째부터는 도구가 합니다" width="100%" src="./profile/art-header-light.svg"></picture>
 
-풀스택 개발자입니다. 요즘은 Claude Code를 쓰다가 필요해진 도구를 직접 만들어 쓰고 있습니다.
+본업은 백엔드를 중심으로 화면과 인프라까지 다루는 풀스택 개발자입니다.<br>
+퇴근하면 AI 에이전트가 사고 치지 않게 붙잡아 두는 도구를 만듭니다.
 
 <a href="https://portfolio.korea-data.cloud/"><img alt="자기소개" src="https://img.shields.io/badge/%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C-444444?style=flat-square"></a>
 <a href="https://velog.io/@dch0202"><img alt="Velog" src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white"></a>
@@ -10,13 +11,16 @@
 
 ### 프로젝트
 
-- [linkly](https://github.com/choiyounggi/linkly): LLM이 읽고 쓰기 쉽게 설계한 프로그래밍 언어. 인터프리터로 실행하거나 MLIR을 거쳐 네이티브 바이너리로 컴파일
-- [groundwork](https://github.com/choiyounggi/groundwork): 매일 쓰는 Claude Code 플러그인 모음. `rm -rf`나 force-push 전에 멈추고 물어보는 가드, 메모리 관리, 임시 파일 정리 등
-- [dev-loop](https://github.com/choiyounggi/dev-loop): 작업을 쪼개 여러 Claude Code 세션에 나눠 맡기는 플러그인. 테스트와 리뷰 포함
-- [jev-gate](https://github.com/choiyounggi/jev-gate): 에이전트가 근거 없이 끝났다고 하면 되돌려 보내는 로컬 판단 모델
-- [cliclaw](https://github.com/choiyounggi/cliclaw): 맥에 띄워 둔 Claude Code, Codex, Pi, Gemini를 텔레그램으로 조종하는 봇
-- [auto-naver-blog](https://github.com/choiyounggi/auto-naver-blog): 사진을 넣으면 네이버 블로그 초안을 써 주는 웹서비스. 발행은 사람이 승인
-- [desk-bat](https://github.com/choiyounggi/desk-bat): 빌드 기다리면서 하는 졸라맨 야구 게임. `⌃⌥H`로 바로 숨기기 가능
+<a href="https://github.com/choiyounggi/linkly"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/art-linkly-dark.svg"><img alt="linkly: LLM이 읽고 쓰기 쉬운 프로그래밍 언어" width="410" src="./profile/art-linkly-light.svg"></picture></a>
+<a href="https://github.com/choiyounggi/groundwork"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/art-groundwork-dark.svg"><img alt="groundwork: 위험한 명령 앞에서 에이전트를 멈춰 세웁니다" width="410" src="./profile/art-groundwork-light.svg"></picture></a>
+<a href="https://github.com/choiyounggi/dev-loop"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/art-dev-loop-dark.svg"><img alt="dev-loop: 일을 쪼개 여러 세션에 나눠 맡깁니다" width="410" src="./profile/art-dev-loop-light.svg"></picture></a>
+<a href="https://github.com/choiyounggi/jev-gate"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/art-jev-gate-dark.svg"><img alt="jev-gate: 근거 없는 “다 했습니다”를 돌려보냅니다" width="410" src="./profile/art-jev-gate-light.svg"></picture></a>
+<a href="https://github.com/choiyounggi/cliclaw"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/art-cliclaw-dark.svg"><img alt="cliclaw: 밖에서 폰으로 시키면 맥이 일합니다" width="410" src="./profile/art-cliclaw-light.svg"></picture></a>
+<a href="https://github.com/choiyounggi/auto-naver-blog"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/art-auto-naver-blog-dark.svg"><img alt="auto-naver-blog: 사진을 넣으면 네이버 블로그 초안이 나옵니다" width="410" src="./profile/art-auto-naver-blog-light.svg"></picture></a>
+
+### 쉬는 시간에는
+
+빌드가 도는 동안 [desk-bat](https://github.com/choiyounggi/desk-bat)으로 야구를 합니다. 누가 오면 `⌃⌥H`로 숨깁니다.
 
 <a href="https://github.com/choiyounggi/desk-bat"><img alt="화면 구석에서 졸라맨이 공을 치는 DeskBat 플레이 장면" src="https://raw.githubusercontent.com/choiyounggi/desk-bat/HEAD/docs/images/gameplay.gif" width="420"></a>
 
@@ -35,11 +39,7 @@
 
 ### 활동
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-ko-dark.svg">
-  <img alt="GitHub 활동 통계" height="150" src="./profile/stats-ko-light.svg">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/langs-dark.svg">
-  <img alt="많이 쓴 언어" height="150" src="./profile/langs-light.svg">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg"><img alt="뱀이 GitHub 잔디를 먹는 애니메이션" width="100%" src="./profile/snake-light.svg"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stats-ko-dark.svg"><img alt="GitHub 활동 통계" height="150" src="./profile/stats-ko-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/langs-dark.svg"><img alt="많이 쓴 언어" height="150" src="./profile/langs-light.svg"></picture>
