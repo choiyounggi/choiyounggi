@@ -45,6 +45,25 @@ jobs:
           fail_on_error: "true"
           options: username=choiyounggi&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=default
 
+      # README.md(한국어)용. README.en.md 는 위의 영어 카드를 쓴다.
+      - name: stats 한국어 (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          path: profile/stats-ko-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+          options: username=choiyounggi&locale=kr&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=github_dark
+
+      - name: stats 한국어 (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          path: profile/stats-ko-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+          options: username=choiyounggi&locale=kr&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&hide_title=true&hide_rank=true&theme=default
+
       - name: top-langs (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -91,6 +110,7 @@ jobs:
           set -euo pipefail
           fail=0
           for f in profile/stats-dark.svg profile/stats-light.svg \
+                   profile/stats-ko-dark.svg profile/stats-ko-light.svg \
                    profile/langs-dark.svg profile/langs-light.svg \
                    profile/trophy-dark.svg profile/trophy-light.svg; do
             if [ ! -s "$f" ]; then
