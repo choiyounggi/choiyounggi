@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Younggi Choi의 GitHub 통계, Rank: B+</title>
-        <desc id="descId">전체 커밋 수  : 1397, PR 횟수: 543, (작년) 기여: 4</desc>
+        <desc id="descId">전체 커밋 수  : 1398, PR 횟수: 544, (작년) 기여: 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -22,7 +22,7 @@
           }
           
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #C3D1D9;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #f6eedc;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -33,7 +33,7 @@
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
-      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #C3D1D9;
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f6eedc;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
     }
     .rank-percentile-header {
@@ -46,7 +46,7 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #1F6FEB;
+      fill: #ff8a4c;
       display: block;
     }
 
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 95.18454560982698;
+        stroke-dashoffset: 95.17305909946187;
       }
     }
   
@@ -118,7 +118,7 @@
           height="99%"
           stroke="#e4e2e2"
           width="303"
-          fill="#0D1117"
+          fill="#1a2240"
           stroke-opacity="0"
         />
 
@@ -159,7 +159,7 @@
         x="174.01"
         y="12.5"
         data-testid="prs"
-      >543</text>
+      >544</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
